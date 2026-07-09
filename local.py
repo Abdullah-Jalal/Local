@@ -21,3 +21,8 @@ async def root():
 async def get_graph():
     return {"message": "Graph data"}
 
+@app.get("/flask")
+async def get_flask():
+    return flask_app()
+def create_app():
+    return app()
