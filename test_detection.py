@@ -50,5 +50,15 @@ for i in range(len(nums)):
 #         total += roman[s[i]]
 # print(total) 
 
-nums = [1,2,2,3,4,5,4]
+class Solution:
+    def hasDuplicate(self, nums: List[int]) -> bool:
+        seen = set()
+        for dup in nums:
+            if dup in seen:
+                return True
+            seen.add(dup)
+        return False        
+nums = [1,2,3,1]
+Solution = Solution()
+print(Solution.hasDuplicate(nums))
 
