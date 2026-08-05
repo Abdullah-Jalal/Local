@@ -50,15 +50,43 @@ for i in range(len(nums)):
 #         total += roman[s[i]]
 # print(total) 
 
-class Solution:
-    def hasDuplicate(self, nums: List[int]) -> bool:
-        seen = set()
-        for dup in nums:
-            if dup in seen:
-                return True
-            seen.add(dup)
-        return False        
-nums = [1,2,3,1]
-Solution = Solution()
-print(Solution.hasDuplicate(nums))
+# class Solution:
+#     def hasDuplicate(self, nums: List[int]) -> bool:
+#         seen = set()
+#         for dup in nums:
+#             if dup in seen:
+#                 return True
+#             seen.add(dup)
+#         return False        
+# nums = [1,2,3,1]
+# Solution = Solution()
+# print(Solution.hasDuplicate(nums))
 
+
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        s_count = {}
+        t_count = {}
+        for char in s:
+            s_count[char] = s_count.get(char,0)+1
+
+        for char in t: 
+            t_count[char] = t_count.get(char,0)+1
+        if s_count == t_count:
+            return True
+        return False
+
+s = "race"
+t = "care"
+Solution=Solution()
+print(Solution.isAnagram(s, t))
+
+
+from collections import defaultdict 
+# from typing import List 
+# # class Solution: 
+# # def groupAnagrams(self, strs: List[str]) -> List[List[str]]: 
+# # seen = defaultdict(list) 
+# # for work in strs: 
+# # random = "".join(sorted(work)) # seen[random].append(work) # return list(seen.values()) strs = ["abc","bca","cab","def","fed","edf","ghi","hig","ihg"] # Solution = Solution() # print(Solution.groupAnagrams(strs))
+    
