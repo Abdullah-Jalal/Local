@@ -91,3 +91,4 @@ from collections import defaultdict
 # # random = "".join(sorted(work)) # seen[random].append(work) # return list(seen.values()) strs = ["abc","bca","cab","def","fed","edf","ghi","hig","ihg"] # Solution = Solution() # print(Solution.groupAnagrams(strs))
 
 print("shark_badge")
+print("still trying")
